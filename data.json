@@ -521,10 +521,10 @@
       "seller": "https://www.bigbang.hr/tv-lg-oled65c61la-165-1cm-65-oled-4k-uhd-120h-p-5000250592/",
       "mode": "pickup",
       "date": "",
-      "status": "processing",
+      "status": "confirmed",
       "note": "",
       "createdAt": 1795783061280,
-      "updatedAt": 1795783061280
+      "updatedAt": 1796206823882
     },
     {
       "id": "acfb06b7-598d-4590-9c8b-dfc23252f0c4",
