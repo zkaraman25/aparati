@@ -545,10 +545,10 @@
       "seller": "ekupi",
       "mode": "home",
       "date": "",
-      "status": "processing",
+      "status": "delivered",
       "note": "",
       "createdAt": 1795783086633,
-      "updatedAt": 1795783086633
+      "updatedAt": 1796312960825
     }
   ]
 }
