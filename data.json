@@ -509,10 +509,10 @@
       "seller": "bigban",
       "mode": "pickup",
       "date": "",
-      "status": "processing",
+      "status": "delivered",
       "note": "",
       "createdAt": 1795783046705,
-      "updatedAt": 1795783046705
+      "updatedAt": 1796648892614
     },
     {
       "id": "a273580b-c5b0-4736-bb4b-f3f1192bb785",
@@ -533,10 +533,10 @@
       "seller": "https://www.beliani.hr/uredska-stolica-omega-crni-647575.html",
       "mode": "home",
       "date": "",
-      "status": "processing",
+      "status": "delivered",
       "note": "",
       "createdAt": 1795783070024,
-      "updatedAt": 1796316322194
+      "updatedAt": 1796648893871
     },
     {
       "id": "c713d10a-e24f-4d4b-8da4-5393f5b5a514",
